@@ -1,6 +1,6 @@
 # Hi, I'm Leandro Fuerte 👋
 
-I'm a frontend developer and UX/UI designer passionate about building interactive and user-friendly interfaces. 
+I'm a developer that work as a frontend engineer passionate about building interactive and user-friendly interfaces. 
 
 ## 🚀 Technologies & Tools
 
@@ -8,6 +8,8 @@ I'm a frontend developer and UX/UI designer passionate about building interactiv
   - TypeScript
   - Javascript
   - Python
+  - C
+  - Java
 
 - **Frontend:**
   - NextJS
@@ -16,7 +18,7 @@ I'm a frontend developer and UX/UI designer passionate about building interactiv
   - React Native
   - CSS
   - Expo
-  - Figma (currently learning!)
+  - Figma
   - TailwindCSS
   - Motion
 
@@ -32,15 +34,9 @@ I'm a frontend developer and UX/UI designer passionate about building interactiv
 
 ## 🌱 Currently Learning
 
-- **Figma:** Learning it to improve the UX/UI of my web apps.
+- **C**: Learning the ins and outs of this amazing language;
 
-## 👨‍💻 Featured Projects
-
-Here are some of my most recent projects where I’ve used the technologies I specialize in (Link to my portfolio):
-
-- [**Projects**](https://fuerte-web.vercel.app/projects)
-
-
+## 👨‍💻 Featured [**Projects**](https://fuerte-web.vercel.app/projects)
 
 ## 📬 Contact Me
 
