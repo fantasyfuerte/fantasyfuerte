@@ -38,7 +38,7 @@ I'm a frontend developer and UX/UI designer passionate about building interactiv
 
 Here are some of my most recent projects where I’ve used the technologies I specialize in (Link to my portfolio):
 
-- [**Projects**](https://fuerte-portfolio.vercel.app/projects)
+- [**Projects**](https://fuerte-web.vercel.app/projects)
 
 
 
