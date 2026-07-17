@@ -10,6 +10,8 @@ I'm a developer that work as a frontend engineer passionate about building inter
   - Python
   - C
   - Java
+  - Racket
+  - Lua
 
 - **Frontend:**
   - NextJS
@@ -22,10 +24,12 @@ I'm a developer that work as a frontend engineer passionate about building inter
   - TailwindCSS
   - Motion
 
-- **Backend (basic knowledge):**
+- **Backend:**
+  - NestJS
   - NodeJS
   - ExpressJS
-  - SQL
+  - SQLite
+  - PostgreSQL
   - PrismaORM
 
 - **Other:**
@@ -34,9 +38,10 @@ I'm a developer that work as a frontend engineer passionate about building inter
 
 ## 🌱 Currently Learning
 
-- **C**: Learning the ins and outs of this amazing language;
+- **C**: Building a chess engine from scratch.
+- **Racket**: Building GUI programs.
 
-## 👨‍💻 Featured [**Projects**](https://fuerte-web.vercel.app/projects)
+## 👨‍💻 Featured [**Projects**](https://fuerte-web.vercel.app/projects) //outdated
 
 ## 📬 Contact Me
 
