@@ -1,57 +1,28 @@
-# Hi, I'm Leandro Fuerte 👋
+# Leandro Fuerte
 
-I'm a developer that work as a frontend engineer passionate about building interactive and user-friendly interfaces. 
+Hey, I'm Leandro. I work as a fullstack dev. Most of the time I'm messing with APIs and trying to make the UI not feel terrible.
 
-## 🚀 Technologies & Tools
+## Stuff I use
 
-- **Languages:**
-  - TypeScript
-  - Javascript
-  - Python
-  - C
-  - Java
-  - Racket
-  - Lua
+**Languages:** TypeScript, JavaScript, Python, C, Java, Racket, Lua, Standard ML
 
-- **Frontend:**
-  - NextJS
-  - React
-  - ViteJS
-  - React Native
-  - CSS
-  - Expo
-  - Figma
-  - TailwindCSS
-  - Motion
+**Frontend:** Next.js, React, Vite, React Native, Expo, CSS, Tailwind CSS, Figma, Motion
 
-- **Backend:**
-  - NestJS
-  - NodeJS
-  - ExpressJS
-  - SQLite
-  - PostgreSQL
-  - PrismaORM
+**Backend:** NestJS, Node.js, Express, SQLite, PostgreSQL, Prisma
 
-- **Other:**
-  - Git & GitHub
-  - Deployment & CI/CD
+**Other:** Git, GitHub, deployment, CI/CD
 
-## 🌱 Currently Learning
+## What I'm messing with right now
 
-- **C**: Building a chess engine from scratch.
-- **Racket**: Building GUI programs.
+- C: building a chess engine from scratch
+- CSE341: doing the programming languages course using sml, java and racket
+- multivariable calculus: masoquism
 
-## 👨‍💻 Featured [**Projects**](https://fuerte-web.vercel.app/projects) //outdated
+## Projects
 
-## 📬 Contact Me
+Some of my old stuff is here: [fuerte-web.vercel.app/projects](https://fuerte-web.vercel.app/projects)
 
-You can find me on:
 
-- [Instagram](https://www.instagram.com/fuerte.ts)
+## Follow me 
 
----
-
-_Crafting solutions, line by line._
-
-## Thanks for visiting my profile! 👨‍💻
-
+- Instagram: [@fuerte.ts](https://www.instagram.com/fuerte.ts)
