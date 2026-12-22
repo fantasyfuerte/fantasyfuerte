@@ -2,7 +2,8 @@
 
 Hey, I'm Leandro. I work as a fullstack dev. Most of the time I'm messing with APIs and trying to make the UI not feel terrible.
 
-## Stuff I use
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fantasyfuerte&langs_count=10&hide=html,css&theme=dark&hide_progress=true&custom_title=Stuff%20I%20use)](https://github.com/fantasyfuerte)
 
 **Languages:** TypeScript, JavaScript, Python, C, Java, Racket, Lua, Standard ML
 
